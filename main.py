@@ -67,7 +67,7 @@ class Cadastro:
 
 R1 = Roupas('camiseta', 3)
 R2 = Roupas('camisa', 5)
-c1 = Cliente('victor', '04266334079')
+c1 = Cliente('joao', '8888888888888')
 painel_dono = painel_dono()
 painel_dono.estoque_interno.adicionar_roupa(R1, R2)
 painel_dono.cadastro_interno.novo_cliente(c1)
